@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>QuickBite — Food Delivery Made Simple</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container header-content">
+            <div class="brand">
+                <img src="logoo.jpeg" alt="QuickBite" class="logo">
+                <span class="brand-name">QuickBite</span>
+            </div>
+
+            <nav class="main-nav" id="mainNav">
+                <a href="#restaurants">Restaurants</a>
+                <a href="my-orders.html">My Orders</a>
+            </nav>
+
+            <div class="header-actions">
+                <button id="signupBtn" class="btn btn-primary">Sign in</button>
+            </div>
+
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Delicious food delivered to your door 🍔</h1>
+                <p class="hero-subtitle">Order from your favorite restaurants and track your delivery in real-time</p>
+                <div class="hero-actions">
+                    <a href="#restaurants" class="btn btn-primary btn-lg">Explore Restaurants</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESTAURANTS -->
+    <section id="restaurants" class="restaurants">
+        <div class="container">
+            <div class="section-header">
+                <h2>Available Restaurants</h2>
+                <p>Browse our selection of top-rated restaurants</p>
+            </div>
+            <div class="restaurant-list" id="restaurantList">
+                <div class="loading">Loading restaurants...</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="logoo.jpeg" alt="QuickBite" class="logo">
+                    <span>QuickBite</span>
+                </div>
+                <div class="footer-links">
+                    <a href="#privacy">Privacy</a>
+                    <a href="#terms">Terms</a>
+                    <a href="#help">Help</a>
+                </div>
+                <div class="footer-copy">
+                    © <span id="year">2024</span> QuickBite. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

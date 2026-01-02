@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>My Orders • QuickBite</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        .orders-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 24px;
+        }
+
+        .orders-header {
+            margin-bottom: 40px;
+        }
+
+        .orders-header h1 {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .orders-header p {
+            color: var(--text-light);
+        }
+
+        .order-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 24px;
+            margin-bottom: 20px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border);
+        }
+
+        .order-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .order-id {
+            font-weight: 700;
+            font-size: 18px;
+        }
+
+        .order-date {
+            font-size: 13px;
+            color: var(--text-light);
+            margin-top: 4px;
+        }
+
+        .order-status {
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 13px;
+        }
+
+        .status-pending {
+            background: #ffeaa7;
+            color: #d35400;
+        }
+
+        .status-preparing {
+            background: #74b9ff;
+            color: #0984e3;
+        }
+
+        .status-delivering {
+            background: #a29bfe;
+            color: #6c5ce7;
+        }
+
+        .status-delivered {
+            background: #55efc4;
+            color: #00b894;
+        }
+
+        .order-items {
+            margin: 16px 0;
+        }
+
+        .order-item {
+            padding: 12px 0;
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid var(--bg);
+        }
+
+        .order-item:last-child {
+            border-bottom: none;
+        }
+
+        .order-total {
+            text-align: right;
+            padding-top: 16px;
+            border-top: 2px solid var(--border);
+            margin-top: 16px;
+        }
+
+        .order-total h3 {
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .empty-state h2 {
+            font-size: 28px;
+            margin-bottom: 12px;
+        }
+
+        .empty-state p {
+            color: var(--text-light);
+            margin-bottom: 24px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="index.html" class="brand">
+                <img src="logoo.jpeg" alt="QuickBite" class="logo">
+                <span class="brand-name">QuickBite</span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html#restaurants">Restaurants</a>
+                <a href="my-orders.html">My Orders</a>
+            </nav>
+
+            <div class="header-actions">
+                <button id="logoutBtn" class="btn btn-sm">Logout</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ORDERS CONTAINER -->
+    <div class="orders-container">
+        <div class="orders-header">
+            <h1>My Orders 📦</h1>
+            <p>Track your food deliveries in real-time</p>
+        </div>
+
+        <div id="ordersContent">
+            <div class="loading">Loading orders...</div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-copy">
+                    © <span id="year">2024</span> QuickBite
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="my-orders.js"></script>
+</body>
+
+</html>
